@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 20th Birthday, Dayangku Nuralya Nazifa 🎀🩵</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --pink-blush: #fff0f6;
+      --pink-soft: #ffc2dc;
+      --pink-rose: #ff85b8;
+      --blue-mist: #eef7ff;
+      --blue-baby: #bae0ff;
+      --blue-sky: #7cc4fa;
+      --cream-paper: #fffaf5;
+      --ink-deep: #2b2342;
+      --ink-muted: #5d527a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: var(--ink-deep);
+      background:
+        radial-gradient(circle at 12% 14%, rgba(255, 194, 220, 0.55) 0%, transparent 45%),
+        radial-gradient(circle at 88% 18%, rgba(186, 224, 255, 0.6) 0%, transparent 48%),
+        radial-gradient(circle at 50% 85%, rgba(255, 214, 232, 0.45) 0%, transparent 55%),
+        linear-gradient(160deg, #fff9fc 0%, #f7fbff 52%, #fff5fa 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-serif-display {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .font-letter {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    .font-hand {
+      font-family: 'Caveat', cursive;
+    }
+
+    /* Subtle scrapbook dot/linen texture */
+    .journal-paper {
+      background-color: var(--cream-paper);
+      background-image: radial-gradient(rgba(130, 155, 205, 0.16) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    /* Floating soft petals & sparkles */
+    @keyframes floatPetal {
+      0%, 100% {
+        transform: translateY(0px) rotate(-5deg);
+      }
+      50% {
+        transform: translateY(-16px) rotate(6deg);
+      }
+    }
+
+    .floating-motif {
+      position: fixed;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.42;
+      animation: floatPetal 9s ease-in-out infinite;
+    }
+
+    /* Entry Gate Transition */
+    #entry-gate {
+      transition: opacity 0.95s ease, transform 0.95s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.95s;
+    }
+
+    #entry-gate.unlocked {
+      opacity: 0;
+      transform: scale(1.04);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    /* Candle Flame & Smoke */
+    @keyframes candleFlicker {
+      0% {
+        transform: translateX(-50%) scale(1, 1) rotate(-2deg);
+      }
+      100% {
+        transform: translateX(-50%) scale(1.06, 0.95) rotate(2.5deg);
+      }
+    }
+
+    .flame {
+      position: absolute;
+      bottom: 100%;
+      left: 50%;
+      width: 20px;
+      height: 32px;
+      border-radius: 50% 50% 35% 35%;
+      background: radial-gradient(ellipse at bottom, #ffffff 15%, #ffe680 48%, #ff7eb6 88%, transparent 100%);
+      box-shadow: 0 0 18px rgba(255, 133, 184, 0.85), 0 0 32px rgba(124, 196, 250, 0.65);
+      transform-origin: bottom center;
+      animation: candleFlicker 0.18s infinite alternate;
+      transition: transform 0.12s ease, opacity 0.35s ease;
+    }
+
+    .flame.out {
+      opacity: 0 !important;
+      transform: translateX(-50%) scale(0) !important;
+      animation: none !important;
+    }
+
+    @keyframes smokeDrift {
+      0% {
+        opacity: 0.85;
+        transform: translate(-50%, 0) scale(0.75);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(-55%, -64px) scale(2.4);
+      }
+    }
+
+    .smoke {
+      position: absolute;
+      bottom: 100%;
+      left: 50%;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.95), rgba(186, 224, 255, 0.45), transparent 75%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .smoke.puff {
+      animation: smokeDrift 1.5s ease-out forwards;
+    }
+
+    /* Spinning Cassette Reels */
+    @keyframes spinReel {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .reel-spin {
+      animation: spinReel 3.2s linear infinite;
+    }
+
+    .reel-paused {
+      animation-play-state: paused;
+    }
+
+    /* Scrapbook Washi Tape */
+    .washi-tape {
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 84px;
+      height: 20px;
+      border-radius: 4px;
+      background: repeating-linear-gradient(
+        45deg,
+        rgba(255, 182, 213, 0.85),
+        rgba(255, 182, 213, 0.85) 8px,
+        rgba(186, 224, 255, 0.85) 8px,
+        rgba(186, 224, 255, 0.85) 16px
+      );
+      box-shadow: 0 2px 6px rgba(93, 82, 122, 0.14);
+      z-index: 10;
+    }
+
+    .scrapbook-card {
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .scrapbook-card:hover {
+      transform: translateY(-5px) rotate(0deg) !important;
+      box-shadow: 0 18px 34px rgba(124, 196, 250, 0.28), 0 8px 20px rgba(255, 133, 184, 0.22);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #fff5fa;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #ffc2dc, #bae0ff);
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body class="selection:bg-pink-200 selection:text-slate-900">
+
+  <!-- Soft Floating Pastel Flowers, Ribbons & Clouds -->
+  <span class="floating-motif text-2xl sm:text-3xl" style="top: 8%; left: 6%;">🌸</span>
+  <span class="floating-motif text-2xl sm:text-3xl" style="top: 16%; right: 8%; animation-delay: 1.5s;">🩵</span>
+  <span class="floating-motif text-2xl sm:text-3xl" style="top: 48%; left: 4%; animation-delay: 3s;">🎀</span>
+  <span class="floating-motif text-2xl sm:text-3xl" style="top: 68%; right: 6%; animation-delay: 2.2s;">🌷</span>
+  <span class="floating-motif text-2xl sm:text-3xl" style="top: 86%; left: 14%; animation-delay: 4s;">✨</span>
+  <span class="floating-motif text-2xl sm:text-3xl" style="top: 34%; right: 4%; animation-delay: 5s;">☁️</span>
+
+  <!-- Toast / Status Notice Bar (Non-blocking feedback) -->
+  <div id="toast-banner" class="fixed top-4 left-1/2 -translate-x-1/2 z-[100] hidden px-5 py-2.5 rounded-full bg-white/95 border-2 border-pink-300 text-xs sm:text-sm font-semibold text-[#2b2342] shadow-xl">
+    <span id="toast-message"></span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 1. ENTRY GATE: BIRTHDAY BANNER + PINK & BLUE '20' CAKE + MIC BLOW    -->
+  <!-- ===================================================================== -->
+  <section id="entry-gate" class="fixed inset-0 z-50 flex flex-col items-center justify-center px-4 py-8 text-center overflow-y-auto bg-[radial-gradient(circle_at_20%_20%,#ffe6f1_0%,#f5faff_55%,#fff0f7_100%)]">
+    <!-- Decorative Pink & Blue Happy Birthday Banner -->
+    <div class="w-full max-w-2xl rounded-3xl px-5 py-4 sm:px-8 sm:py-5 mb-6 bg-white/85 backdrop-blur-md border-2 border-pink-200 shadow-[0_14px_35px_rgba(124,196,250,0.28),0_8px_22px_rgba(255,133,184,0.22)]">
+      <div class="flex items-center justify-center gap-2 text-base sm:text-xl mb-1.5">
+        <span>🎀</span>
+        <span>🌸</span>
+        <span class="px-3 py-0.5 rounded-full text-[11px] sm:text-xs font-semibold tracking-wider uppercase bg-gradient-to-r from-pink-100 to-sky-100 text-[#433666] border border-pink-200">
+          20th Birthday Journal • Make a Wish
+        </span>
+        <span>🩵</span>
+        <span>🎀</span>
+      </div>
+      <h1 class="font-serif-display text-2xl sm:text-4xl md:text-[2.65rem] font-bold bg-gradient-to-r from-[#d94b8c] via-[#5c5288] to-[#2b82c9] bg-clip-text text-transparent leading-tight">
+        Happy 20th Birthday,<br />Dayangku Nuralya Nazifa
+      </h1>
+      <p class="text-xs sm:text-sm text-[#5d527a] mt-2">
+        Blow out the &ldquo;20&rdquo; candles using your microphone to open your pink &amp; blue birthday journal ✨
+      </p>
+    </div>
+
+    <!-- Cute Pastel Pink & Blue Birthday Cake with '20' Candles -->
+    <div class="flex flex-col items-center my-2 select-none">
+      <div class="flex items-end justify-center gap-6 mb-1 z-10">
+        <!-- Candle 2 -->
+        <div class="relative flex flex-col items-center">
+          <div id="flame-1" class="flame"></div>
+          <div id="smoke-1" class="smoke"></div>
+          <span class="font-serif-display font-bold text-2xl text-[#d94b8c] drop-shadow-[0_2px_8px_rgba(255,182,213,0.9)] mb-0.5">2</span>
+          <div class="w-3.5 h-11 rounded-md bg-gradient-to-b from-pink-200 to-pink-400 border border-white shadow"></div>
+        </div>
+
+        <!-- Candle 0 -->
+        <div class="relative flex flex-col items-center">
+          <div id="flame-2" class="flame" style="animation-delay: 0.1s;"></div>
+          <div id="smoke-2" class="smoke" style="animation-delay: 0.12s;"></div>
+          <span class="font-serif-display font-bold text-2xl text-[#2b82c9] drop-shadow-[0_2px_8px_rgba(162,210,255,0.95)] mb-0.5">0</span>
+          <div class="w-3.5 h-11 rounded-md bg-gradient-to-b from-sky-200 to-sky-400 border border-white shadow"></div>
+        </div>
+      </div>
+
+      <!-- Top Tier (Soft Pastel Pink) -->
+      <div class="relative w-44 sm:w-48 h-16 rounded-t-2xl rounded-b-md bg-gradient-to-b from-[#ffd1e6] to-[#ff9ec7] border-2 border-white shadow-lg flex items-center justify-center z-10">
+        <span class="text-sm sm:text-base tracking-widest">🎀 🌸 🩵 🌸 🎀</span>
+      </div>
+
+      <!-- Bottom Tier (Soft Baby/Sky Blue) -->
+      <div class="relative w-60 sm:w-64 h-20 rounded-t-2xl rounded-b-xl bg-gradient-to-b from-[#cbe8ff] to-[#8ccaff] border-2 border-white shadow-xl flex items-center justify-center -mt-1">
+        <span class="text-base sm:text-lg tracking-widest">🩵 🍓 ✨ 🫐 🩵</span>
+      </div>
+
+      <!-- Cake Plate -->
+      <div class="w-64 sm:w-72 h-3.5 rounded-full bg-gradient-to-r from-pink-200 via-white to-sky-200 border border-pink-100 -mt-1 shadow-md"></div>
+    </div>
+
+    <!-- Microphone Breath Meter & Controls -->
+    <div class="w-full max-w-md mt-6 p-4 sm:p-5 rounded-3xl bg-white/90 backdrop-blur-md border-2 border-sky-200 shadow-[0_12px_30px_rgba(124,196,250,0.22)] flex flex-col items-center gap-3">
+      <div class="w-56 h-3 rounded-full bg-pink-100/80 border border-pink-200 overflow-hidden p-0.5">
+        <div id="breath-meter" class="h-full w-0 rounded-full bg-gradient-to-r from-sky-300 via-pink-300 to-pink-400 transition-all duration-75"></div>
+      </div>
+      <p id="mic-status" class="text-xs sm:text-sm font-medium text-[#4a3f6b]">
+        Enable your mic and blow gently at the candles!
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-2.5 w-full">
+        <button id="enable-mic-btn" type="button" class="px-5 py-2.5 rounded-full font-semibold text-xs sm:text-sm text-[#2b2342] bg-gradient-to-r from-pink-200 via-pink-100 to-sky-200 hover:brightness-105 active:scale-95 border border-pink-300 shadow-md transition cursor-pointer">
+          🎙️ Enable Mic to Blow
+        </button>
+        <button id="fallback-blow-btn" type="button" class="px-4 py-2.5 rounded-full font-semibold text-xs sm:text-sm text-[#2b6cb0] bg-sky-100/80 hover:bg-sky-200/80 border border-dashed border-sky-400 active:scale-95 transition cursor-pointer">
+          🌬️ Tap to blow out candles
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 2. MAIN JOURNAL SANCTUARY: BANNER + LETTER + CASSETTE + SCRAPBOOK    -->
+  <!-- ===================================================================== -->
+  <main id="main-sanctuary" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-7 pb-24 opacity-0 translate-y-4 transition-all duration-1000">
+
+    <!-- Top Happy Birthday Banner -->
+    <header class="rounded-3xl px-5 py-6 sm:px-10 sm:py-8 mb-12 text-center bg-white/85 backdrop-blur-md border-2 border-pink-200 shadow-[0_14px_36px_rgba(255,133,184,0.18),0_8px_24px_rgba(124,196,250,0.2)]">
+      <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-gradient-to-r from-pink-100 to-sky-100 text-[#4a3f6b] border border-pink-200 mb-3">
+        <span>🌸</span>
+        <span>Turning Twenty • Forever &amp; Always</span>
+        <span>🩵</span>
+      </div>
+      <h2 class="font-serif-display text-3xl sm:text-5xl font-bold bg-gradient-to-r from-[#d94b8c] via-[#584b82] to-[#2b82c9] bg-clip-text text-transparent">
+        Happy 20th Birthday, Dayangku Nuralya Nazifa
+      </h2>
+      <p class="max-w-2xl mx-auto text-xs sm:text-sm text-[#5d527a] mt-2.5">
+        A dreamy pink-and-blue scrapbook &amp; mixtape journal filled with your birthday letter, songs made for you, and memories we&rsquo;ll keep adding to.
+      </p>
+    </header>
+
+    <!-- Romantic Pink & Blue Journal Letter Card -->
+    <section class="max-w-3xl mx-auto mb-14" aria-label="Birthday Love Letter">
+      <div class="relative journal-paper rounded-3xl px-6 py-8 sm:px-11 sm:py-10 border-2 border-pink-200 shadow-[0_16px_38px_rgba(255,133,184,0.22)]">
+        <div class="washi-tape"></div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-pink-200/80 pb-3.5 mb-5">
+          <span class="font-serif-display text-base sm:text-xl font-bold text-[#c9427f]">
+            💌 A Birthday Note For Sayang
+          </span>
+          <span class="px-3 py-0.5 rounded-full text-xs font-semibold bg-sky-100 text-[#2b6cb0] border border-sky-200">
+            20th Birthday Edition 🎀🩵
+          </span>
+        </div>
+
+        <div class="font-letter text-xl sm:text-2xl font-bold leading-relaxed text-[#2b2342] whitespace-pre-wrap break-words">hi sayangggg,happy birthdayy sayangg HEUEHUEUEUUEEUUEUEUEUEU bertambahh sudahh umurr sayanggg arhhhhh makinn tuaa sudahh darii akuuuuuuu wlaupun memang syaang tuanhehe setahun jaa laaa,sayangg i lovee you sonmuchhhhh dont worry cause i will alwas be here with you syaanggg aku janjii kitaa akann kahwin sayangggg i wanna spend the rest of my life with younsayang i know this is not much but i hopee you like it syaangggg MWAHHHHHH</div>
+
+        <div class="mt-7 pt-4 border-t border-sky-200/80 flex items-center justify-between gap-4">
+          <span class="font-hand text-2xl sm:text-3xl font-bold text-[#c9427f]">
+            Always with you, sayang 🩷🩵
+          </span>
+          <span class="px-3.5 py-1.5 rounded-2xl bg-gradient-to-r from-pink-100 to-sky-100 border border-pink-200 font-hand text-xl font-bold text-[#2b2342]">
+            20 &amp; Beyond ✨
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- "SONGS FOR YOU" CASSETTE & PLAYLIST MODULE (INSPIRED BY VIDEO_1.MP4) -->
+    <!-- =================================================================== -->
+    <section class="mb-16" aria-label="Songs for You Cassette Mixtape">
+      <div class="journal-paper rounded-3xl p-5 sm:p-8 border-2 border-sky-200 shadow-[0_16px_40px_rgba(124,196,250,0.24)]">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-5 mb-6 border-b border-pink-200/80">
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-widest text-[#c9427f]">
+              FOR DAYANGKU NURALYA NAZIFA • MIXTAPE
+            </p>
+            <h3 class="font-serif-display text-2xl sm:text-3xl font-bold text-[#2b2342]">
+              Songs for You  Cassette 🎀🩵
+            </h3>
+          </div>
+          <button id="open-add-song-btn" type="button" class="px-4 py-2.5 rounded-full font-semibold text-xs sm:text-sm text-[#2b2342] bg-gradient-to-r from-pink-200 via-pink-100 to-sky-200 hover:brightness-105 active:scale-95 border border-pink-300 shadow transition cursor-pointer self-start sm:self-auto">
+            ➕ Add Song / Future Song
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Left / Center: Illustrated Pink & Blue Cassette + Track List -->
+          <div class="lg:col-span-7 space-y-5">
+            <!-- Cassette Deck Card -->
+            <div class="rounded-3xl p-4 sm:p-6 bg-gradient-to-br from-[#ffe8f2] via-[#fff9fc] to-[#e6f4ff] border-2 border-pink-200 shadow-inner">
+              <div class="rounded-2xl p-4 sm:p-5 bg-gradient-to-r from-[#ffbad6] via-[#ffd9e8] to-[#bfe3ff] border-2 border-white shadow-md">
+                <div class="flex items-center justify-between text-[11px] font-bold tracking-wider uppercase text-[#4a3f6b] mb-3">
+                  <span>SIDE A • SWEET &amp; SOFT</span>
+                  <span id="now-playing-badge" class="px-2.5 py-0.5 rounded-full bg-white/80 text-[#c9427f]">Ready to Play</span>
+                </div>
+
+                <!-- Cassette Window with Spinning Reels -->
+                <div class="rounded-2xl bg-white/85 backdrop-blur-sm border-2 border-pink-200/90 px-4 py-4 flex items-center justify-between gap-3 shadow-sm">
+                  <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-4 border-pink-300 bg-sky-100 flex items-center justify-center relative shrink-0">
+                    <div id="reel-left" class="w-full h-full rounded-full flex items-center justify-center reel-spin reel-paused">
+                      <span class="w-2 h-6 bg-pink-400 rounded-full"></span>
+                      <span class="w-6 h-2 bg-sky-400 rounded-full absolute"></span>
+                    </div>
+                  </div>
+
+                  <div class="text-center min-w-0 flex-1">
+                    <div id="cassette-track-title" class="font-serif-display text-base sm:text-lg font-bold text-[#2b2342] truncate">
+                      Pick a song below
+                    </div>
+                    <div id="cassette-track-sub" class="text-xs text-[#5d527a] truncate">
+                      Add your own audio or future songs anytime
+                    </div>
+                  </div>
+
+                  <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-4 border-sky-300 bg-pink-100 flex items-center justify-center relative shrink-0">
+                    <div id="reel-right" class="w-full h-full rounded-full flex items-center justify-center reel-spin reel-paused">
+                      <span class="w-2 h-6 bg-sky-400 rounded-full"></span>
+                      <span class="w-6 h-2 bg-pink-400 rounded-full absolute"></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-3 flex items-center justify-between text-xs font-medium text-[#4a3f6b]">
+                  <span id="cassette-status-text">Paused</span>
+                  <button id="cassette-stop-btn" type="button" class="px-3 py-1 rounded-full bg-white/80 hover:bg-white text-xs font-semibold text-[#4a3f6b] border border-pink-200 cursor-pointer">
+                    ⏹ Stop
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Playlist Tracks -->
+            <div id="playlist-container" class="space-y-2.5">
+              <!-- Populated by JavaScript -->
+            </div>
+          </div>
+
+          <!-- Right: Liner Note Card (Inspired by video_1.mp4) -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-3xl p-5 sm:p-6 bg-gradient-to-b from-[#fff2f8] to-[#eef8ff] border-2 border-pink-200 shadow-md">
+              <div class="text-[11px] font-bold uppercase tracking-widest text-[#2b6cb0] mb-2">
+                LINER NOTE • FOR FUTURE DAYS
+              </div>
+              <p class="font-letter text-lg sm:text-xl font-semibold leading-relaxed text-[#2b2342]">
+                Hey sayang, I made this little pink-and-blue cassette corner for you. You can add songs right now or save songs for future dates, road trips, and quiet nights together. Press play whenever you want a sweet melody. 🩷🩵🎶
+              </p>
+              <div class="mt-4 pt-3 border-t border-pink-200/70 flex items-center justify-between text-xs text-[#5d527a]">
+                <span>Tip: Upload MP3/WAV/M4A or save song ideas</span>
+                <span class="font-hand text-xl font-bold text-[#c9427f]">Mixtape XX</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- "OUR MEMORIES & FUTURE MEMORIES" SCRAPBOOK GALLERY                  -->
+    <!-- =================================================================== -->
+    <section aria-label="Our Memories and Future Memories">
+      <div class="text-center mb-8">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-semibold bg-pink-100 text-[#c9427f] border border-pink-200 mb-2">
+          🌸 Scrapbook &amp; Future Chapters 🩵
+        </span>
+        <h3 class="font-serif-display text-2xl sm:text-4xl font-bold text-[#2b2342]">
+          Our Memories &amp; Future Memories
+        </h3>
+        <p class="max-w-2xl mx-auto text-xs sm:text-sm text-[#5d527a] mt-1.5">
+          All 8 memory cards are ready — tap <strong>📷 Photo</strong> on any card to attach/replace its picture, tap a photo to zoom in, or tap <strong>➕ Add Future Memory</strong> to save new photos with descriptions!
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mt-5">
+          <button id="open-add-future-btn" type="button" class="px-5 py-2.5 rounded-full font-semibold text-xs sm:text-sm text-[#2b2342] bg-gradient-to-r from-pink-200 via-pink-100 to-sky-200 hover:brightness-105 active:scale-95 border border-pink-300 shadow-md transition cursor-pointer">
+            ➕ Add Future Memory
+          </button>
+          <button id="bulk-photo-btn" type="button" class="px-4 py-2.5 rounded-full font-semibold text-xs sm:text-sm text-[#2b6cb0] bg-sky-100/80 hover:bg-sky-200/80 border border-dashed border-sky-400 active:scale-95 transition cursor-pointer">
+            📂 Bulk Attach Photos
+          </button>
+          <button id="export-journal-btn" type="button" class="px-4 py-2.5 rounded-full font-semibold text-xs sm:text-sm text-[#c9427f] bg-pink-100/80 hover:bg-pink-200/80 border border-dashed border-pink-400 active:scale-95 transition cursor-pointer">
+            💾 Save Updated HTML
+          </button>
+          <input id="bulk-photo-input" type="file" accept="image/*" multiple class="hidden" />
+        </div>
+      </div>
+
+      <div id="memory-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-7 items-start">
+        <!-- Rendered by JavaScript -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 1: ADD SONG / FUTURE SONG                                       -->
+  <!-- ===================================================================== -->
+  <div id="add-song-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/50 backdrop-blur-sm">
+    <div class="relative w-full max-w-md rounded-3xl p-6 journal-paper border-2 border-pink-300 shadow-2xl">
+      <button id="close-song-modal" type="button" class="absolute top-3.5 right-4 text-2xl font-bold text-[#5d527a] hover:text-[#c9427f] cursor-pointer">&times;</button>
+      <h4 class="font-serif-display text-xl font-bold text-center text-[#2b2342] mb-4">
+        🎶 Add Song or Future Song
+      </h4>
+
+      <form id="add-song-form" class="space-y-3.5">
+        <div>
+          <label class="block text-xs font-bold text-[#4a3f6b] mb-1">Song Title</label>
+          <input id="song-title-input" type="text" required placeholder="e.g., Our Song, Future Roadtrip Song..." class="w-full px-3.5 py-2 rounded-xl bg-white border border-pink-200 text-sm text-[#2b2342] focus:outline-none focus:border-sky-400" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-[#4a3f6b] mb-1">Artist / Note</label>
+          <input id="song-artist-input" type="text" placeholder="e.g., For our 21st birthday or late night drive" class="w-full px-3.5 py-2 rounded-xl bg-white border border-pink-200 text-sm text-[#2b2342] focus:outline-none focus:border-sky-400" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-[#4a3f6b] mb-1">When is this song for?</label>
+          <select id="song-tag-input" class="w-full px-3.5 py-2 rounded-xl bg-white border border-pink-200 text-sm text-[#2b2342] focus:outline-none focus:border-sky-400">
+            <option value="Now">For Right Now 🎀</option>
+            <option value="Future">Future Use ✨</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-[#4a3f6b] mb-1">Audio File (Optional — MP3, WAV, M4A)</label>
+          <input id="song-file-input" type="file" accept="audio/*" class="w-full text-xs text-[#5d527a] file:mr-3 file:py-1.5 file:px-3 file:rounded-full file:border-0 file:text-xs file:font-bold file:bg-sky-200 file:text-[#2b2342] hover:file:bg-sky-300 cursor-pointer" />
+          <p class="text-[11px] text-[#5d527a] mt-1">
+            If no audio file is attached, pressing play plays a soft pastel lullaby chime.
+          </p>
+        </div>
+
+        <button type="submit" class="w-full py-2.5 rounded-full font-semibold text-sm text-[#2b2342] bg-gradient-to-r from-pink-200 via-pink-100 to-sky-200 hover:brightness-105 border border-pink-300 shadow transition cursor-pointer">
+          💿 Save to Cassette
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 2: ADD FUTURE MEMORY WITH DESCRIPTION                           -->
+  <!-- ===================================================================== -->
+  <div id="add-memory-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/50 backdrop-blur-sm">
+    <div class="relative w-full max-w-md rounded-3xl p-6 journal-paper border-2 border-sky-300 shadow-2xl">
+      <button id="close-memory-modal" type="button" class="absolute top-3.5 right-4 text-2xl font-bold text-[#5d527a] hover:text-[#c9427f] cursor-pointer">&times;</button>
+      <h4 class="font-serif-display text-xl font-bold text-center text-[#2b2342] mb-4">
+        🌸 Add Future Memory
+      </h4>
+
+      <form id="future-memory-form" class="space-y-3.5">
+        <div>
+          <label class="block text-xs font-bold text-[#4a3f6b] mb-1">Choose Photo</label>
+          <input id="future-photo-input" type="file" accept="image/*" required class="w-full text-xs text-[#5d527a] file:mr-3 file:py-1.5 file:px-3 file:rounded-full file:border-0 file:text-xs file:font-bold file:bg-pink-200 file:text-[#2b2342] hover:file:bg-pink-300 cursor-pointer" />
+          <div id="future-preview-box" class="mt-2 w-full h-40 rounded-2xl border-2 border-dashed border-pink-300 bg-white/80 flex items-center justify-center overflow-hidden cursor-pointer">
+            <span class="text-xs text-[#5d527a]">Tap to preview photo</span>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-[#4a3f6b] mb-1">Memory Title</label>
+          <input id="future-title-input" type="text" required placeholder="e.g., Beach Sunset, Graduation, Wedding..." class="w-full px-3.5 py-2 rounded-xl bg-white border border-pink-200 text-sm text-[#2b2342] focus:outline-none focus:border-sky-400" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-[#4a3f6b] mb-1">Date</label>
+          <input id="future-date-input" type="date" class="w-full px-3.5 py-2 rounded-xl bg-white border border-pink-200 text-sm text-[#2b2342] focus:outline-none focus:border-sky-400" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-[#4a3f6b] mb-1">Description / Memory Story</label>
+          <textarea id="future-desc-input" rows="2" placeholder="Describe this moment or what we want to do..." class="w-full px-3.5 py-2 rounded-xl bg-white border border-pink-200 text-sm text-[#2b2342] focus:outline-none focus:border-sky-400"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-2.5 rounded-full font-semibold text-sm text-[#2b2342] bg-gradient-to-r from-pink-200 via-pink-100 to-sky-200 hover:brightness-105 border border-pink-300 shadow transition cursor-pointer">
+          🎀 Save Memory
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 3: PHOTO LIGHTBOX VIEWER                                        -->
+  <!-- ===================================================================== -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
+    <div class="relative max-w-3xl w-full text-center bg-white/95 rounded-3xl p-4 sm:p-6 border-2 border-pink-200 shadow-2xl">
+      <button id="close-lightbox" type="button" class="absolute top-3 right-4 text-2xl font-bold text-[#5d527a] hover:text-[#c9427f] cursor-pointer">&times;</button>
+      <img id="lightbox-img" src="" alt="Enlarged Memory" class="max-h-[70vh] max-w-full mx-auto rounded-2xl border border-pink-200 object-contain" />
+      <p id="lightbox-title" class="font-hand text-2xl sm:text-3xl font-bold text-[#c9427f] mt-3"></p>
+      <p id="lightbox-desc" class="text-xs sm:text-sm text-[#5d527a] mt-1 max-w-xl mx-auto"></p>
+    </div>
+  </div>
+
+  <script>
+    /* =====================================================================
+     * 1. INITIAL 8 MEMORIES & INITIAL CASSETTE SONGS
+     * ===================================================================== */
+    const INITIAL_MEMORIES = [
+      {
+        id: 'mem-1',
+        fileName: '37796.webp',
+        title: 'First Date Scrapbook',
+        date: 'Chapter I',
+        description: 'Our first date moments, AirDrop snapshots, heart shadow & sweet beginnings.',
+        emoji: '🎀',
+        isFuture: false
+      },
+      {
+        id: 'mem-2',
+        fileName: '47157.webp',
+        title: 'Floral Sketchbook Page',
+        date: 'Chapter II',
+        description: 'Detailed pencil drawing with blossoms and quiet artistic details.',
+        emoji: '🌸',
+        isFuture: false
+      },
+      {
+        id: 'mem-3',
+        fileName: '47158.jpg',
+        title: 'Bear Onesie & Lyrics',
+        date: '8 / 6 / 2026',
+        description: 'Cute bear illustration with "I think I\'m gonna love you for my whole life~".',
+        emoji: '🧸',
+        isFuture: false
+      },
+      {
+        id: 'mem-4',
+        fileName: '100385.webp',
+        title: 'Yellow Outfit Photobooth',
+        date: 'Chapter IV',
+        description: 'Matching yellow looks, photobooth strips & sweet food moments.',
+        emoji: '🌼',
+        isFuture: false
+      },
+      {
+        id: 'mem-5',
+        fileName: '131149.jpg',
+        title: 'Matching Caps Mirror',
+        date: 'Chapter V',
+        description: 'Side-by-side mirror snapshot wearing matching caps.',
+        emoji: '🩵',
+        isFuture: false
+      },
+      {
+        id: 'mem-6',
+        fileName: '131150.jpg',
+        title: 'Playful Mirror Pose',
+        date: 'Chapter VI',
+        description: 'Silly expressions and matching caps in the mirror.',
+        emoji: '✨',
+        isFuture: false
+      },
+      {
+        id: 'mem-7',
+        fileName: '148846.jpg',
+        title: 'Pink & Blue Promise Rings',
+        date: 'Chapter VII',
+        description: 'Blue & silver rings in a pink box — a promise for our future together.',
+        emoji: '💍',
+        isFuture: false
+      },
+      {
+        id: 'mem-8',
+        fileName: '148828.jpg',
+        title: 'Nutcracker Day Out',
+        date: 'Chapter VIII',
+        description: 'Smiling beside the Nutcracker on a fun day out.',
+        emoji: '🌷',
+        isFuture: false
+      }
+    ];
+
+    const INITIAL_SONGS = [
+      {
+        id: 'song-1',
+        title: 'Our Birthday Melody',
+        artist: 'Sweet Pastel Mixtape • For Sayang',
+        tag: 'Now',
+        audioDataUrl: '',
+        isCustom: false
+      },
+      {
+        id: 'song-2',
+        title: 'Future Roadtrip & Sunset Song',
+        artist: 'Saved for Future Dates',
+        tag: 'Future',
+        audioDataUrl: '',
+        isCustom: false
+      }
+    ];
+
+    /* =====================================================================
+     * 2. INDEXEDDB PERSISTENCE (MEMORIES & SONGS)
+     * ===================================================================== */
+    const DB_NAME = 'Dayangku20thPastelJournalDB';
+    const MEM_STORE = 'memories';
+    const SONG_STORE = 'songs';
+    let db = null;
+    let memoriesList = [];
+    let songsList = [];
+
+    function showToast(msg) {
+      const banner = document.getElementById('toast-banner');
+      const text = document.getElementById('toast-message');
+      text.textContent = msg;
+      banner.classList.remove('hidden');
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => banner.classList.add('hidden'), 2800);
+    }
+
+    function openDB() {
+      return new Promise((resolve) => {
+        try {
+          const req = indexedDB.open(DB_NAME, 1);
+          req.onupgradeneeded = (e) => {
+            const database = e.target.result;
+            if (!database.objectStoreNames.contains(MEM_STORE)) {
+              database.createObjectStore(MEM_STORE, { keyPath: 'id' });
+            }
+            if (!database.objectStoreNames.contains(SONG_STORE)) {
+              database.createObjectStore(SONG_STORE, { keyPath: 'id' });
+            }
+          };
+          req.onsuccess = (e) => {
+            db = e.target.result;
+            resolve(db);
+          };
+          req.onerror = () => resolve(null);
+        } catch {
+          resolve(null);
+        }
+      });
+    }
+
+    function readAll(storeName) {
+      return new Promise((resolve) => {
+        if (!db) return resolve([]);
+        try {
+          const tx = db.transaction(storeName, 'readonly');
+          const req = tx.objectStore(storeName).getAll();
+          req.onsuccess = () => resolve(req.result || []);
+          req.onerror = () => resolve([]);
+        } catch {
+          resolve([]);
+        }
+      });
+    }
+
+    function putItem(storeName, item) {
+      return new Promise((resolve) => {
+        if (!db) return resolve();
+        try {
+          const tx = db.transaction(storeName, 'readwrite');
+          tx.objectStore(storeName).put(item);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => resolve();
+        } catch {
+          resolve();
+        }
+      });
+    }
+
+    function deleteItem(storeName, id) {
+      return new Promise((resolve) => {
+        if (!db) return resolve();
+        try {
+          const tx = db.transaction(storeName, 'readwrite');
+          tx.objectStore(storeName).delete(id);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => resolve();
+        } catch {
+          resolve();
+        }
+      });
+    }
+
+    /* =====================================================================
+     * 3. PASTEL PINK & BLUE FALLBACK ART + IMAGE COMPRESSION
+     * ===================================================================== */
+    function createPastelFallback(title, emoji) {
+      const safeTitle = String(title || 'Memory').replace(/[<>&"]/g, '');
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+        <defs>
+          <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#ffe6f1"/>
+            <stop offset="55%" stop-color="#fff8fc"/>
+            <stop offset="100%" stop-color="#e3f2ff"/>
+          </linearGradient>
+        </defs>
+        <rect width="400" height="500" fill="url(#pg)"/>
+        <rect x="20" y="20" width="360" height="460" rx="24" fill="none" stroke="#f5a9cc" stroke-width="2.5" stroke-dasharray="8 8"/>
+        <circle cx="200" cy="195" r="74" fill="#ffffff" stroke="#90cdf4" stroke-width="3"/>
+        <text x="200" y="215" font-size="58" text-anchor="middle">${emoji || '🎀'}</text>
+        <text x="200" y="315" font-family="sans-serif" font-size="17" font-weight="bold" fill="#2b2342" text-anchor="middle">${safeTitle.slice(0, 28)}</text>
+        <text x="200" y="346" font-family="sans-serif" font-size="13" fill="#5d527a" text-anchor="middle">Tap "📷 Photo" below to attach picture</text>
+      </svg>`;
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    }
+
+    function compressPhoto(file, done) {
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          const maxDim = 1100;
+          let { width: w, height: h } = img;
+          if (w > maxDim || h > maxDim) {
+            if (w > h) {
+              h = Math.round((h * maxDim) / w);
+              w = maxDim;
+            } else {
+              w = Math.round((w * maxDim) / h);
+              h = maxDim;
+            }
+          }
+          const canvas = document.createElement('canvas');
+          canvas.width = w;
+          canvas.height = h;
+          canvas.getContext('2d').drawImage(img, 0, 0, w, h);
+          done(canvas.toDataURL('image/jpeg', 0.84));
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    /* =====================================================================
+     * 4. RENDER SCRAPBOOK MEMORY GALLERY & ADD FUTURE MEMORY CARD
+     * ===================================================================== */
+    const memoryGrid = document.getElementById('memory-grid');
+    const lightboxModal = document.getElementById('lightbox-modal');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxTitle = document.getElementById('lightbox-title');
+    const lightboxDesc = document.getElementById('lightbox-desc');
+
+    function renderMemories() {
+      memoryGrid.innerHTML = '';
+
+      memoriesList.forEach((mem, idx) => {
+        const tilt = idx % 2 === 0 ? '-rotate-1' : 'rotate-1';
+        const displaySrc = mem.dataUrl || mem.fileName;
+        const fallbackSrc = createPastelFallback(mem.title, mem.emoji);
+
+        const card = document.createElement('article');
+        card.className = `scrapbook-card relative rounded-3xl p-3.5 bg-white/95 border-2 ${mem.isFuture ? 'border-sky-300' : 'border-pink-200'} shadow-lg ${tilt}`;
+
+        card.innerHTML = `
+          <div class="washi-tape"></div>
+          ${mem.isFuture ? '<span class="absolute top-5 right-5 z-10 px-2.5 py-0.5 rounded-full text-[11px] font-bold text-[#2b2342] bg-gradient-to-r from-pink-200 to-sky-200 border border-white shadow">✨ Future Memory</span>' : ''}
+
+          <div class="w-full aspect-[4/5] rounded-2xl overflow-hidden bg-pink-50 border border-pink-100 cursor-pointer group">
+            <img src="${displaySrc}" alt="${mem.title}" class="w-full h-full object-cover transition duration-300 group-hover:scale-105" />
+          </div>
+
+          <div class="mt-3 flex items-start justify-between gap-2">
+            <div class="min-w-0">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-[#2b82c9]">${mem.date || 'Sweet Memory'}</div>
+              <h4 class="font-hand text-2xl font-bold text-[#2b2342] leading-tight truncate">${mem.title}</h4>
+              ${mem.description ? `<p class="text-xs text-[#5d527a] mt-0.5 line-clamp-2">${mem.description}</p>` : ''}
+            </div>
+
+            <div class="flex flex-col gap-1 shrink-0">
+              <label class="px-2.5 py-1 rounded-xl text-[11px] font-bold bg-pink-100 hover:bg-pink-200 text-[#c9427f] border border-pink-200 cursor-pointer transition">
+                📷 Photo
+                <input type="file" accept="image/*" class="hidden" />
+              </label>
+              ${mem.isFuture ? `<button type="button" data-del-mem="${mem.id}" class="px-2.5 py-1 rounded-xl text-[11px] font-bold bg-sky-100 hover:bg-sky-200 text-[#2b6cb0] border border-sky-200 cursor-pointer transition">🗑️</button>` : ''}
+            </div>
+          </div>
+        `;
+
+        const imgEl = card.querySelector('img');
+        imgEl.addEventListener('error', () => {
+          if (imgEl.src !== fallbackSrc) {
+            imgEl.src = fallbackSrc;
+          }
+        });
+
+        imgEl.parentElement.addEventListener('click', () => {
+          lightboxImg.src = imgEl.src;
+          lightboxTitle.textContent = `${mem.title}${mem.date ? ' • ' + mem.date : ''}`;
+          lightboxDesc.textContent = mem.description || '';
+          lightboxModal.classList.remove('hidden');
+          lightboxModal.classList.add('flex');
+        });
+
+        const photoInput = card.querySelector('input[type="file"]');
+        photoInput.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          compressPhoto(file, async (dataUrl) => {
+            mem.dataUrl = dataUrl;
+            await putItem(MEM_STORE, mem);
+            renderMemories();
+            showToast(`Saved photo for "${mem.title}" 🩷`);
+          });
+        });
+
+        const delBtn = card.querySelector('[data-del-mem]');
+        if (delBtn) {
+          delBtn.addEventListener('click', async () => {
+            memoriesList = memoriesList.filter((m) => m.id !== mem.id);
+            await deleteItem(MEM_STORE, mem.id);
+            renderMemories();
+            showToast('Removed future memory');
+          });
+        }
+
+        memoryGrid.appendChild(card);
+      });
+
+      // "+ Add Future Memory" Card Slot
+      const addCard = document.createElement('button');
+      addCard.type = 'button';
+      addCard.className = 'w-full min-h-[360px] rounded-3xl border-2 border-dashed border-sky-300 hover:border-pink-400 bg-white/75 hover:bg-pink-50/80 p-6 flex flex-col items-center justify-center text-center transition hover:-translate-y-1 shadow-sm cursor-pointer';
+      addCard.innerHTML = `
+        <span class="w-16 h-16 rounded-full bg-gradient-to-br from-pink-200 to-sky-200 text-[#2b2342] text-3xl font-bold flex items-center justify-center shadow mb-3">+</span>
+        <span class="font-serif-display text-lg font-bold text-[#2b2342]">Add Future Memory</span>
+        <span class="text-xs text-[#5d527a] mt-1">Pick a photo, title, date &amp; description for future memories</span>
+      `;
+      addCard.addEventListener('click', openAddMemoryModal);
+      memoryGrid.appendChild(addCard);
+    }
+
+    /* =====================================================================
+     * 5. CASSETTE AUDIO & PLAYLIST PLAYER (UPLOADED AUDIO + SOFT CHIME)
+     * ===================================================================== */
+    const playlistContainer = document.getElementById('playlist-container');
+    const cassetteTitle = document.getElementById('cassette-track-title');
+    const cassetteSub = document.getElementById('cassette-track-sub');
+    const cassetteStatus = document.getElementById('cassette-status-text');
+    const nowPlayingBadge = document.getElementById('now-playing-badge');
+    const reelLeft = document.getElementById('reel-left');
+    const reelRight = document.getElementById('reel-right');
+
+    let activeSongId = null;
+    let isPlayingSong = false;
+    let audioEl = new Audio();
+    let chimeTimer = null;
+    let chimeCtx = null;
+
+    function stopAllAudio() {
+      audioEl.pause();
+      if (chimeTimer) {
+        clearInterval(chimeTimer);
+        chimeTimer = null;
+      }
+      if (chimeCtx) {
+        try { chimeCtx.close(); } catch {}
+        chimeCtx = null;
+      }
+      isPlayingSong = false;
+      reelLeft.classList.add('reel-paused');
+      reelRight.classList.add('reel-paused');
+      cassetteStatus.textContent = 'Paused';
+      nowPlayingBadge.textContent = 'Paused';
+      renderPlaylist();
+    }
+
+    function startChimeMelody(freqOffset = 0) {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      chimeCtx = new AudioCtx();
+      const notes = [523.25, 659.25, 783.99, 1046.5, 783.99, 659.25, 587.33, 698.46];
+      let i = 0;
+
+      const playStep = () => {
+        if (!chimeCtx) return;
+        const osc = chimeCtx.createOscillator();
+        const gain = chimeCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.value = notes[i % notes.length] + freqOffset;
+        gain.gain.setValueAtTime(0.05, chimeCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.0001, chimeCtx.currentTime + 0.65);
+        osc.connect(gain);
+        gain.connect(chimeCtx.destination);
+        osc.start();
+        osc.stop(chimeCtx.currentTime + 0.68);
+        i++;
+      };
+
+      playStep();
+      chimeTimer = setInterval(playStep, 520);
+    }
+
+    function toggleSongPlay(song, index) {
+      if (activeSongId === song.id && isPlayingSong) {
+        stopAllAudio();
+        return;
+      }
+
+      stopAllAudio();
+      activeSongId = song.id;
+      isPlayingSong = true;
+
+      cassetteTitle.textContent = song.title;
+      cassetteSub.textContent = song.artist || (song.tag === 'Future' ? 'Saved for Future Use' : 'For Sayang');
+      cassetteStatus.textContent = song.audioDataUrl ? 'Playing uploaded song' : 'Playing pastel melody';
+      nowPlayingBadge.textContent = `Playing #${index + 1}`;
+      reelLeft.classList.remove('reel-paused');
+      reelRight.classList.remove('reel-paused');
+
+      if (song.audioDataUrl) {
+        audioEl.src = song.audioDataUrl;
+        audioEl.play().catch(() => {
+          startChimeMelody(index * 18);
+        });
+        audioEl.onended = () => stopAllAudio();
+      } else {
+        startChimeMelody(index * 18);
+      }
+
+      renderPlaylist();
+    }
+
+    function renderPlaylist() {
+      playlistContainer.innerHTML = '';
+
+      songsList.forEach((song, idx) => {
+        const playingThis = activeSongId === song.id && isPlayingSong;
+        const row = document.createElement('div');
+        row.className = `flex items-center justify-between gap-3 px-4 py-3 rounded-2xl border transition ${
+          playingThis
+            ? 'bg-gradient-to-r from-pink-100/90 to-sky-100/90 border-pink-300 shadow-sm'
+            : 'bg-white/90 hover:bg-pink-50/70 border-pink-200/80'
+        }`;
+
+        const tagPill = song.tag === 'Future'
+          ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-sky-100 text-[#2b6cb0] border border-sky-200">Future Use</span>'
+          : '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-pink-100 text-[#c9427f] border border-pink-200">Now</span>';
+
+        row.innerHTML = `
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="text-xs font-bold text-[#5d527a] w-5 shrink-0">${String(idx + 1).padStart(2, '0')}</span>
+            <div class="min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="font-semibold text-sm text-[#2b2342] truncate">${song.title}</span>
+                ${tagPill}
+                ${song.audioDataUrl ? '<span class="text-[10px] font-semibold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">Audio Attached</span>' : ''}
+              </div>
+              <p class="text-xs text-[#5d527a] truncate">${song.artist || 'Sweet mixtape track'}</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button type="button" data-play-song="${song.id}" class="px-3.5 py-1.5 rounded-full text-xs font-bold ${
+              playingThis
+                ? 'bg-pink-400 text-white'
+                : 'bg-gradient-to-r from-pink-200 to-sky-200 text-[#2b2342] hover:brightness-105'
+            } cursor-pointer transition">
+              ${playingThis ? '⏸ Pause' : '▶ Play'}
+            </button>
+            ${song.isCustom ? `<button type="button" data-del-song="${song.id}" class="px-2.5 py-1.5 rounded-full text-xs font-bold bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 cursor-pointer">✕</button>` : ''}
+          </div>
+        `;
+
+        row.querySelector('[data-play-song]').addEventListener('click', () => toggleSongPlay(song, idx));
+
+        const delBtn = row.querySelector('[data-del-song]');
+        if (delBtn) {
+          delBtn.addEventListener('click', async () => {
+            if (activeSongId === song.id) stopAllAudio();
+            songsList = songsList.filter((s) => s.id !== song.id);
+            await deleteItem(SONG_STORE, song.id);
+            renderPlaylist();
+            showToast('Removed song from cassette');
+          });
+        }
+
+        playlistContainer.appendChild(row);
+      });
+    }
+
+    document.getElementById('cassette-stop-btn').addEventListener('click', stopAllAudio);
+
+    /* =====================================================================
+     * 6. MODALS (ADD SONG, ADD FUTURE MEMORY, LIGHTBOX) & HTML EXPORT
+     * ===================================================================== */
+    // Add Song Modal
+    const songModal = document.getElementById('add-song-modal');
+    document.getElementById('open-add-song-btn').addEventListener('click', () => {
+      document.getElementById('add-song-form').reset();
+      songModal.classList.remove('hidden');
+      songModal.classList.add('flex');
+    });
+    document.getElementById('close-song-modal').addEventListener('click', () => {
+      songModal.classList.add('hidden');
+      songModal.classList.remove('flex');
+    });
+
+    document.getElementById('add-song-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const title = document.getElementById('song-title-input').value.trim();
+      const artist = document.getElementById('song-artist-input').value.trim();
+      const tag = document.getElementById('song-tag-input').value;
+      const file = document.getElementById('song-file-input').files[0];
+
+      const saveNewSong = async (audioDataUrl) => {
+        const newSong = {
+          id: 'song-' + Date.now(),
+          title: title || 'Untitled Song',
+          artist: artist || (tag === 'Future' ? 'Saved for Future Use' : 'Special Song'),
+          tag,
+          audioDataUrl: audioDataUrl || '',
+          isCustom: true
+        };
+        songsList.push(newSong);
+        await putItem(SONG_STORE, newSong);
+        renderPlaylist();
+        songModal.classList.add('hidden');
+        songModal.classList.remove('flex');
+        showToast(`Added "${newSong.title}" to cassette 🎶`);
+      };
+
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = (ev) => saveNewSong(ev.target.result);
+        reader.readAsDataURL(file);
+      } else {
+        saveNewSong('');
+      }
+    });
+
+    // Add Future Memory Modal
+    const memoryModal = document.getElementById('add-memory-modal');
+    const futurePhotoInput = document.getElementById('future-photo-input');
+    const futurePreviewBox = document.getElementById('future-preview-box');
+    let pendingFuturePhoto = '';
+
+    function openAddMemoryModal() {
+      pendingFuturePhoto = '';
+      document.getElementById('future-memory-form').reset();
+      document.getElementById('future-date-input').valueAsDate = new Date();
+      futurePreviewBox.innerHTML = '<span class="text-xs text-[#5d527a]">Tap to preview photo</span>';
+      memoryModal.classList.remove('hidden');
+      memoryModal.classList.add('flex');
+    }
+
+    function closeAddMemoryModal() {
+      memoryModal.classList.add('hidden');
+      memoryModal.classList.remove('flex');
+    }
+
+    document.getElementById('open-add-future-btn').addEventListener('click', openAddMemoryModal);
+    document.getElementById('close-memory-modal').addEventListener('click', closeAddMemoryModal);
+    futurePreviewBox.addEventListener('click', () => futurePhotoInput.click());
+
+    futurePhotoInput.addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      compressPhoto(file, (dataUrl) => {
+        pendingFuturePhoto = dataUrl;
+        futurePreviewBox.innerHTML = `<img src="${dataUrl}" alt="Preview" class="w-full h-full object-cover" />`;
+      });
+    });
+
+    document.getElementById('future-memory-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!pendingFuturePhoto) return;
+
+      const title = document.getElementById('future-title-input').value.trim();
+      const dateVal = document.getElementById('future-date-input').value;
+      const description = document.getElementById('future-desc-input').value.trim();
+
+      const newMem = {
+        id: 'future-' + Date.now(),
+        title: title || 'Future Memory',
+        date: dateVal || 'Future Chapter',
+        description,
+        emoji: '🩵',
+        dataUrl: pendingFuturePhoto,
+        isFuture: true
+      };
+
+      memoriesList.push(newMem);
+      await putItem(MEM_STORE, newMem);
+      renderMemories();
+      closeAddMemoryModal();
+      showToast(`Pinned "${newMem.title}" to memories 🌸`);
+    });
+
+    // Bulk Attach Photos
+    const bulkBtn = document.getElementById('bulk-photo-btn');
+    const bulkInput = document.getElementById('bulk-photo-input');
+    bulkBtn.addEventListener('click', () => bulkInput.click());
+    bulkInput.addEventListener('change', (e) => {
+      const files = Array.from(e.target.files || []);
+      let idx = 0;
+      files.forEach((file) => {
+        const base = file.name.split('.')[0].toLowerCase();
+        let target = memoriesList.find((m) => !m.isFuture && m.fileName && m.fileName.toLowerCase().startsWith(base));
+        if (!target) {
+          while (idx < memoriesList.length && memoriesList[idx].isFuture) idx++;
+          if (idx < memoriesList.length) target = memoriesList[idx++];
+        }
+        if (target) {
+          compressPhoto(file, async (dataUrl) => {
+            target.dataUrl = dataUrl;
+            await putItem(MEM_STORE, target);
+            renderMemories();
+          });
+        }
+      });
+      if (files.length) showToast(`Attached ${files.length} photo(s) 🎀`);
+    });
+
+    // Export Standalone Updated HTML
+    document.getElementById('export-journal-btn').addEventListener('click', () => {
+      const memJson = JSON.stringify(memoriesList);
+      const songJson = JSON.stringify(songsList);
+      let htmlOut = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      htmlOut = htmlOut.replace(
+        /const INITIAL_MEMORIES = \[[\s\S]*?\];/,
+        `const INITIAL_MEMORIES = ${memJson};`
+      );
+      htmlOut = htmlOut.replace(
+        /const INITIAL_SONGS = \[[\s\S]*?\];/,
+        `const INITIAL_SONGS = ${songJson};`
+      );
+
+      const blob = new Blob([htmlOut], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Dayangku-20th-Birthday-Journal.html';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Exported updated HTML journal 💾');
+    });
+
+    // Close Lightbox
+    document.getElementById('close-lightbox').addEventListener('click', () => {
+      lightboxModal.classList.add('hidden');
+      lightboxModal.classList.remove('flex');
+    });
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) {
+        lightboxModal.classList.add('hidden');
+        lightboxModal.classList.remove('flex');
+      }
+    });
+
+    /* =====================================================================
+     * 7. MICROPHONE CANDLE BLOW-OUT ENTRY GATE
+     * ===================================================================== */
+    const enableMicBtn = document.getElementById('enable-mic-btn');
+    const fallbackBlowBtn = document.getElementById('fallback-blow-btn');
+    const micStatus = document.getElementById('mic-status');
+    const breathMeter = document.getElementById('breath-meter');
+    const flame1 = document.getElementById('flame-1');
+    const flame2 = document.getElementById('flame-2');
+
+    let blownOut = false;
+    let breathProgress = 0;
+    let micStream = null;
+
+    function blowOutCandles() {
+      if (blownOut) return;
+      blownOut = true;
+      if (micStream) {
+        micStream.getTracks().forEach((t) => t.stop());
+      }
+      breathMeter.style.width = '100%';
+      flame1.classList.add('out');
+      flame2.classList.add('out');
+      document.getElementById('smoke-1').classList.add('puff');
+      document.getElementById('smoke-2').classList.add('puff');
+      micStatus.textContent = '✨ Candles blown out! Opening your birthday journal... ✨';
+
+      setTimeout(() => {
+        document.getElementById('entry-gate').classList.add('unlocked');
+        const main = document.getElementById('main-sanctuary');
+        main.classList.remove('opacity-0', 'translate-y-4');
+        main.classList.add('opacity-100', 'translate-y-0');
+      }, 1150);
+    }
+
+    fallbackBlowBtn.addEventListener('click', blowOutCandles);
+
+    enableMicBtn.addEventListener('click', async () => {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        micStatus.textContent = 'Mic not supported here — tap "Tap to blow out candles"!';
+        return;
+      }
+
+      try {
+        enableMicBtn.disabled = true;
+        enableMicBtn.textContent = '🎧 Listening... Blow Now!';
+        micStatus.textContent = '🌬️ Blow steadily into your microphone to put out the candles!';
+
+        micStream = await navigator.mediaDevices.getUserMedia({
+          audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false }
+        });
+
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        const ctx = new AudioCtx();
+        const source = ctx.createMediaStreamSource(micStream);
+        const analyser = ctx.createAnalyser();
+        analyser.fftSize = 256;
+        source.connect(analyser);
+
+        const bins = new Uint8Array(analyser.frequencyBinCount);
+
+        function detectBreath() {
+          if (blownOut) return;
+          analyser.getByteFrequencyData(bins);
+          let sum = 0;
+          for (let i = 0; i < 36; i++) sum += bins[i];
+          const avg = sum / 36;
+
+          if (avg > 34) {
+            breathProgress = Math.min(100, breathProgress + 5);
+            const tilt = Math.min(26, (avg - 30) * 0.7);
+            flame1.style.transform = `translateX(-50%) scale(0.9, 0.75) rotate(${tilt}deg)`;
+            flame2.style.transform = `translateX(-50%) scale(0.9, 0.75) rotate(${-tilt}deg)`;
+          } else {
+            breathProgress = Math.max(0, breathProgress - 1.5);
+            flame1.style.transform = '';
+            flame2.style.transform = '';
+          }
+
+          breathMeter.style.width = `${breathProgress}%`;
+
+          if (breathProgress >= 100) {
+            blowOutCandles();
+            return;
+          }
+          requestAnimationFrame(detectBreath);
+        }
+
+        detectBreath();
+      } catch {
+        enableMicBtn.disabled = false;
+        enableMicBtn.textContent = '🎙️ Retry Mic';
+        micStatus.textContent = 'Mic permission declined — tap "Tap to blow out candles" to open!';
+      }
+    });
+
+    /* =====================================================================
+     * 8. BOOTSTRAP APPLICATION
+     * ===================================================================== */
+    (async function init() {
+      await openDB();
+
+      const savedMems = await readAll(MEM_STORE);
+      const memMap = new Map(savedMems.map((m) => [m.id, m]));
+      const baseMems = INITIAL_MEMORIES.map((m) => memMap.get(m.id) || m);
+      const futureMems = savedMems.filter((m) => m.isFuture);
+      memoriesList = [...baseMems, ...futureMems];
+
+      const savedSongs = await readAll(SONG_STORE);
+      const songMap = new Map(savedSongs.map((s) => [s.id, s]));
+      const baseSongs = INITIAL_SONGS.map((s) => songMap.get(s.id) || s);
+      const customSongs = savedSongs.filter((s) => s.isCustom);
+      songsList = [...baseSongs, ...customSongs];
+
+      renderMemories();
+      renderPlaylist();
+    })();
+  </script>
+</body>
+</html>
